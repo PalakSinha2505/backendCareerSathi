@@ -12,8 +12,9 @@ app = FastAPI(
 
 # ---------------- CORS CONFIG ----------------
 origins = [
-    "http://localhost:5173",  # Vite dev
-    "https://careersathi-rm5f.onrender.com",  # production frontend (if hosted)
+    "http://localhost:5173",
+    "https://career-sathi-frontend.vercel.app",
+    "https://career-sathi-frontend-bez190ttc-palaks-projects-654b8f8e.vercel.app",
 ]
 
 app.add_middleware(
